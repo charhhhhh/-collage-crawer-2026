@@ -1,0 +1,433 @@
+[
+{
+    "年份": "113",
+    "學校代碼": "050",
+    "學校名稱": "實踐大學",
+    "第一階篩選標準": "https://www.cac.edu.tw/CacLink/apply113/113applY_xSievePk4g_T43D54VO_91S/html_sieve_113_Ks7Zx/Standard/report/050.htm",
+    "113年分發標準": "https://www.cac.edu.tw/CacLink/apply113/113appLy_F3gh9Yd_EntraNce_D95pE3ta/html_entrance_77Gf9Kw2/standard_html/standard_050.html"
+},
+{
+    "校系名稱": "食品營養與保健生技學系(臺北校區)",
+    "校系代碼": "050012",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050012.htm"
+},
+{
+    "校系名稱": "食品營養與保健生技學系食品科技與法律組(臺北校區)",
+    "校系代碼": "050022",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050022.htm"
+},
+{
+    "校系名稱": "社會工作學系兒少、家庭與性別組(臺北校區)",
+    "校系代碼": "050032",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050032.htm"
+},
+{
+    "校系名稱": "社會工作學系老人、長照與身障組(臺北校區)",
+    "校系代碼": "050042",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050042.htm"
+},
+{
+    "校系名稱": "社會工作學系醫務與心理衛生組(臺北校區)",
+    "校系代碼": "050052",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050052.htm"
+},
+{
+    "校系名稱": "家庭研究與兒童發展學系(臺北校區)",
+    "校系代碼": "050062",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050062.htm"
+},
+{
+    "校系名稱": "餐飲管理學系廚藝組(臺北校區)",
+    "校系代碼": "050072",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050072.htm"
+},
+{
+    "校系名稱": "餐飲管理學系餐旅組(臺北校區)",
+    "校系代碼": "050082",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050082.htm"
+},
+{
+    "校系名稱": "餐飲管理學系青年儲蓄帳戶組(臺北校區)",
+    "校系代碼": "050092",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050092.htm"
+},
+{
+    "校系名稱": "音樂學系Ｂ組(臺北校區)",
+    "校系代碼": "050102",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050102.htm"
+},
+{
+    "校系名稱": "法律學系(臺北校區)",
+    "校系代碼": "050112",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050112.htm"
+},
+{
+    "校系名稱": "服裝設計學系(臺北校區)",
+    "校系代碼": "050122",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050122.htm"
+},
+{
+    "校系名稱": "媒體傳達設計學系動畫影像設計組(臺北校區)",
+    "校系代碼": "050132",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050132.htm"
+},
+{
+    "校系名稱": "媒體傳達設計學系創意媒體設計組(臺北校區)",
+    "校系代碼": "050142",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050142.htm"
+},
+{
+    "校系名稱": "工業產品設計學系(臺北校區)",
+    "校系代碼": "050152",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050152.htm"
+},
+{
+    "校系名稱": "建築設計學系人文藝術組(臺北校區)",
+    "校系代碼": "050162",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050162.htm"
+},
+{
+    "校系名稱": "建築設計學系創意科技組(臺北校區)",
+    "校系代碼": "050172",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050172.htm"
+},
+{
+    "校系名稱": "建築職人學士學位學程(臺北校區)",
+    "校系代碼": "050182",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050182.htm"
+},
+{
+    "校系名稱": "會計學系會計審計組(臺北校區)",
+    "校系代碼": "050192",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050192.htm"
+},
+{
+    "校系名稱": "會計學系永續會計組(臺北校區)",
+    "校系代碼": "050202",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050202.htm"
+},
+{
+    "校系名稱": "國際經營與貿易學系貿易經營組(臺北校區)",
+    "校系代碼": "050212",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050212.htm"
+},
+{
+    "校系名稱": "國際經營與貿易學系跨境行銷組(臺北校區)",
+    "校系代碼": "050222",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050222.htm"
+},
+{
+    "校系名稱": "國際經營與貿易學系貿易金融組(臺北校區)",
+    "校系代碼": "050232",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050232.htm"
+},
+{
+    "校系名稱": "國際經營與貿易學系智慧物流組(臺北校區)",
+    "校系代碼": "050242",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050242.htm"
+},
+{
+    "校系名稱": "企業管理學系(臺北校區)",
+    "校系代碼": "050252",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050252.htm"
+},
+{
+    "校系名稱": "財務金融學系(臺北校區)",
+    "校系代碼": "050262",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050262.htm"
+},
+{
+    "校系名稱": "財務金融學系數位行銷設計組(臺北校區)",
+    "校系代碼": "050272",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050272.htm"
+},
+{
+    "校系名稱": "風險管理與保險學系(臺北校區)",
+    "校系代碼": "050282",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050282.htm"
+},
+{
+    "校系名稱": "應用外語學系(臺北校區)",
+    "校系代碼": "050292",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050292.htm"
+},
+{
+    "校系名稱": "應用外語學系數位應用組(臺北校區)",
+    "校系代碼": "050302",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050302.htm"
+},
+{
+    "校系名稱": "資訊科技與管理學系人工智慧與大數據組(臺北校區)",
+    "校系代碼": "050312",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050312.htm"
+},
+{
+    "校系名稱": "資訊科技與管理學系雲端運算與物聯網組(臺北校區)",
+    "校系代碼": "050322",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050322.htm"
+},
+{
+    "校系名稱": "資訊科技與管理學系數位媒體設計組(臺北校區)",
+    "校系代碼": "050332",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050332.htm"
+},
+{
+    "校系名稱": "資訊科技與管理學系APCS組(臺北校區)",
+    "校系代碼": "050342",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050342.htm"
+},
+{
+    "校系名稱": "資訊科技與管理學系(資安組)(臺北校區)",
+    "校系代碼": "050352",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050352.htm"
+},
+{
+    "校系名稱": "國際企業英語學士學位學程(社會組)(臺北校區)",
+    "校系代碼": "050362",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050362.htm"
+},
+{
+    "校系名稱": "國際企業英語學士學位學程(自然組)(臺北校區)",
+    "校系代碼": "050372",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050372.htm"
+},
+{
+    "校系名稱": "智慧服務管理英語學士學位學程(臺北校區)",
+    "校系代碼": "050382",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050382.htm"
+},
+{
+    "校系名稱": "東南亞智慧商務學士學位學程語言文化組(高雄校區)",
+    "校系代碼": "050392",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050392.htm"
+},
+{
+    "校系名稱": "東南亞智慧商務學士學位學程雲端商務組(高雄校區)",
+    "校系代碼": "050402",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050402.htm"
+},
+{
+    "校系名稱": "東南亞智慧商務學士學位學程行銷流通管理組(高雄校區)",
+    "校系代碼": "050412",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050412.htm"
+},
+{
+    "校系名稱": "會計暨稅務學系綠色會計組(高雄校區)",
+    "校系代碼": "050422",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050422.htm"
+},
+{
+    "校系名稱": "會計暨稅務學系財務金融組(高雄校區)",
+    "校系代碼": "050432",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050432.htm"
+},
+{
+    "校系名稱": "會計暨稅務學系會計AI組(高雄校區)",
+    "校系代碼": "050442",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050442.htm"
+},
+{
+    "校系名稱": "會計暨稅務學系財富管理組(高雄校區)",
+    "校系代碼": "050452",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050452.htm"
+},
+{
+    "校系名稱": "國際企業管理學系外匯數位金融組(高雄校區)",
+    "校系代碼": "050462",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050462.htm"
+},
+{
+    "校系名稱": "國際企業管理學系日韓商務與貿易組(高雄校區)",
+    "校系代碼": "050472",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050472.htm"
+},
+{
+    "校系名稱": "國際企業管理學系品牌行銷企劃組(高雄校區)",
+    "校系代碼": "050482",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050482.htm"
+},
+{
+    "校系名稱": "國際企業管理學系德國商務與投資組(高雄校區)",
+    "校系代碼": "050492",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050492.htm"
+},
+{
+    "校系名稱": "金融管理學系數位金融組(高雄校區)",
+    "校系代碼": "050502",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050502.htm"
+},
+{
+    "校系名稱": "金融管理學系金融實務組(高雄校區)",
+    "校系代碼": "050512",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050512.htm"
+},
+{
+    "校系名稱": "金融管理學系金融商品組(高雄校區)",
+    "校系代碼": "050522",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050522.htm"
+},
+{
+    "校系名稱": "金融管理學系財務數理組(高雄校區)",
+    "校系代碼": "050532",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050532.htm"
+},
+{
+    "校系名稱": "資訊管理學系物聯網應用組(高雄校區)",
+    "校系代碼": "050542",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050542.htm"
+},
+{
+    "校系名稱": "資訊管理學系人工智慧與雲端應用組(高雄校區)",
+    "校系代碼": "050552",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050552.htm"
+},
+{
+    "校系名稱": "資訊科技與通訊學系App設計組(高雄校區)",
+    "校系代碼": "050562",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050562.htm"
+},
+{
+    "校系名稱": "資訊科技與通訊學系人工智慧物聯網組(高雄校區)",
+    "校系代碼": "050572",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050572.htm"
+},
+{
+    "校系名稱": "資訊科技與通訊學系智慧機器人組(高雄校區)",
+    "校系代碼": "050582",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050582.htm"
+},
+{
+    "校系名稱": "資訊科技與通訊學系無人機組(高雄校區)",
+    "校系代碼": "050592",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050592.htm"
+},
+{
+    "校系名稱": "資訊模擬與設計學系數位3D動畫設計組(高雄校區)",
+    "校系代碼": "050602",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050602.htm"
+},
+{
+    "校系名稱": "資訊模擬與設計學系互動遊戲設計組(高雄校區)",
+    "校系代碼": "050612",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050612.htm"
+},
+{
+    "校系名稱": "資訊模擬與設計學系AR/VR體感科技組(高雄校區)",
+    "校系代碼": "050622",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050622.htm"
+},
+{
+    "校系名稱": "電腦動畫學士學位學程3D組(高雄校區)",
+    "校系代碼": "050632",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050632.htm"
+},
+{
+    "校系名稱": "視覺特效學士學位學程影視視覺特效組(高雄校區)",
+    "校系代碼": "050642",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050642.htm"
+},
+{
+    "校系名稱": "視覺特效學士學位學程遊戲視覺特效組(高雄校區)",
+    "校系代碼": "050652",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050652.htm"
+},
+{
+    "校系名稱": "服飾設計與經營學系品牌經營與行銷組(高雄校區)",
+    "校系代碼": "050662",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050662.htm"
+},
+{
+    "校系名稱": "服飾設計與經營學系服裝設計與數位應用組(高雄校區)",
+    "校系代碼": "050672",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050672.htm"
+},
+{
+    "校系名稱": "觀光管理學系餐飲暨旅館管理組(高雄校區)",
+    "校系代碼": "050682",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050682.htm"
+},
+{
+    "校系名稱": "觀光管理學系旅運事業組(高雄校區)",
+    "校系代碼": "050692",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050692.htm"
+},
+{
+    "校系名稱": "休閒產業管理學系休閒文創規劃組(高雄校區)",
+    "校系代碼": "050702",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050702.htm"
+},
+{
+    "校系名稱": "休閒產業管理學系遊憩運動企劃組(高雄校區)",
+    "校系代碼": "050712",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050712.htm"
+},
+{
+    "校系名稱": "休閒產業管理學系精品咖啡烘焙經營組(高雄校區)",
+    "校系代碼": "050722",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050722.htm"
+},
+{
+    "校系名稱": "應用日文學系(高雄校區)",
+    "校系代碼": "050732",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050732.htm"
+},
+{
+    "校系名稱": "應用日文學系商務組(高雄校區)",
+    "校系代碼": "050742",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050742.htm"
+},
+{
+    "校系名稱": "應用日文學系翻譯組(高雄校區)",
+    "校系代碼": "050752",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050752.htm"
+},
+{
+    "校系名稱": "應用日文學系實習組(高雄校區)",
+    "校系代碼": "050762",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050762.htm"
+},
+{
+    "校系名稱": "音樂學系(臺北校區)",
+    "校系代碼": "050772",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050772.htm"
+},
+{
+    "校系名稱": "服飾設計與經營學系藝術創作設計組(高雄校區)",
+    "校系代碼": "050782",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050782.htm"
+},
+{
+    "校系名稱": "時尚設計學系視覺影像設計組(高雄校區)",
+    "校系代碼": "050792",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050792.htm"
+},
+{
+    "校系名稱": "時尚設計學系整體造型設計組(高雄校區)",
+    "校系代碼": "050802",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050802.htm"
+},
+{
+    "校系名稱": "電腦動畫學士學位學程2D組(高雄校區)",
+    "校系代碼": "050812",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050812.htm"
+},
+{
+    "校系名稱": "電腦動畫學士學位學程2D3D通修組(高雄校區)",
+    "校系代碼": "050822",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050822.htm"
+},
+{
+    "校系名稱": "資訊模擬與設計學系遊戲美術設計組(高雄校區)",
+    "校系代碼": "050832",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050832.htm"
+},
+{
+    "校系名稱": "資訊管理學系運動資訊應用組(高雄校區)",
+    "校系代碼": "050842",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050842.htm"
+},
+{
+    "校系名稱": "觀光管理學系運動暨自然旅遊組(高雄校區)",
+    "校系代碼": "050852",
+    "校系分則": "https://www.cac.edu.tw/apply113/system/ColQry_vforStu113apply_GF84ad9zx/html/113_050852.htm"
+}]
