@@ -1,9 +1,5 @@
 fcu
 venv
-<<<<<<< HEAD
-__pycache__/
-=======
 __pycache__
 cookie.txt
 .playwright-mcp
->>>>>>> origin/master
