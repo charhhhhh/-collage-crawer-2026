@@ -20,6 +20,7 @@ def fetch(url, max_retry=3):
             time.sleep(2 * attempt)
 
 headers = {
+<<<<<<< HEAD
     "cookie": "cf_clearance=CrH7TXNPJ9mGhtLxzZz6efnwS5CFjWoqZl6OYmIcCnMiwjo-YvEl2frNpe7kekvcvYCjN9U6liQih14A5VP3eaaGUhew6ULObczPYJ_hnjy5TS3IK8nVZWqoL2SntMNlVW3VxX0eKduKybfxG0s87u4hWaPck5ngXp4a-IeW9u6d2XpBeZzZUiTAFzFUApIMT-GQwv2PcfgvNX-kbh8EjA9AqzeO2L4VVoO4CmkG6DK4DIAs4egs36RazioMsIORh29OqqXJhqMPRmpQ9tYT3vgViRmImrIVvlbbR8UPZXB10bAQfgAz0z12WMQ1XZjUQW4rPUeiKsFmyTbf9Jun5bpGU4MXTO1D36Tw59Q24wxP6XMA-VaY3n1MYt-qGPFMfInPhHy7TOXM9qhHobmettEHTrToo1jIq7iPtyy8YFPziOF0Bu3j5fNaXcBBC-XH; PHPSESSID=jb20e4fi3th5jsjva4tt4i3i57",
     "user-agent": "Mozilla/5.0 (X11; Linux x86_64; rv:160.0) Gecko/20100101 Firefox/160.0",
 }
@@ -30,17 +31,38 @@ CAC_BASE = "https://www.cac.edu.tw/cacportal/apply_his_report"
 for now in range(1, min(70, len(school_mun_114))):
     print(f"now={now} school_mun_114={school_mun_114[now]}", end="---")
     url = f"https://www.com.tw/cross/university_{school_mun_114[now]}_{year}.html"
+=======
+    "cookie": "cf_clearance=CuivLbcVRzZalB28EgA3Vr6iPIWBsl2WQylXph9-bUK476hR7SRljBp0hegi2oxorU_m4EUiagzBE2aMbM44lQYUlbDwFv6PvdwyIG-XRJPIxDVRjUKSuK7nbgYOzA-0mTI4hlZPHa-TF4AjMAfTlnbID94HJoRC6ycsMzchBn9Tuhn0ksmoy0m50Tig_UwuX4hs-QAH0awDY7K7GT5HdWqxLfLlHEgl0pIWixO7ovTkVIAm2LcN0N-CRY_mp9yLQzr3KxLt8BlIWNP3zsJFZIjbL_yZ1zT3DmpwMYtFiVqrnyqFAoB-QGX5MAqUfWckFqGlX0OzW1gpcywTycT4dwtLfIWdBdgwWpPUfx9Lw7ckcCSeGXXj50Poiz-SnCZfwz4wDfSkelr4jJl2zwVDqsnBKDUt_KoPd1wxFc9AczfneXR3ruZjRqahKuX7kolome9DeGjffcw; PHPSESSID=vjf5cko1u9o6o70aur3lpppaa4",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0",
+}
+
+
+year = 115
+CAC_BASE = "https://www.cac.edu.tw/cacportal/apply_his_report"
+for now in range(len(school_mun_115)):
+    print(f"now={now} school_mun_115={school_mun_115[now]}", end="---")
+    url = f"https://www.com.tw/cross/university_{school_mun_115[now]}_{year}.html"
+>>>>>>> origin/master
     print(url)
     response = fetch(url)
 
     # 確認請求成功
     if response is not None and response.status_code == 200:
+<<<<<<< HEAD
         code = school_mun_114[now]
         outputtitle = []
         output = []
         save_dir = os.path.join("data", f"{year}-schools")
         os.makedirs(save_dir, exist_ok=True)
         path = os.path.join(save_dir, f"{school_mun_114[now]}.json")
+=======
+        code = school_mun_115[now]
+        outputtitle = []
+        output = []
+        save_dir =  os.path.join("data", f"{year}-schools")
+        os.makedirs(save_dir, exist_ok=True)
+        path = os.path.join(save_dir, f"{school_mun_115[now]}.json")
+>>>>>>> origin/master
         soup = BeautifulSoup(response.text, "html.parser")
 
         school_name = []
