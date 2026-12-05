@@ -1,0 +1,5 @@
+fcu
+venv
+__pycache__
+cookie.txt
+.playwright-mcp
